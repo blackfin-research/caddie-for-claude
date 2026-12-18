@@ -16,7 +16,7 @@
     "listings",
     "shipping"
   ],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.caddieapp.dev/assistants/",
   "supportUrl": "https://www.caddieapp.dev/support/",
   "privacyPolicyUrl": "https://www.caddieapp.dev/legal/privacy",
