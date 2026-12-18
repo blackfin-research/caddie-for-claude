@@ -9,6 +9,7 @@
     "url": "https://www.caddieapp.dev"
   },
   "homepage": "https://www.caddieapp.dev/about/",
+  "repository": "https://github.com/blackfin-research/caddie-for-claude",
   "keywords": [
     "selling",
     "ebay",
