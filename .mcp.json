@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "caddie": { "type": "http", "url": "https://api.caddieapp.dev/mcp" }
+  }
+}

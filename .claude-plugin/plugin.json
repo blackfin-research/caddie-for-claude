@@ -1,0 +1,25 @@
+{
+  "name": "caddie",
+  "displayName": "Caddie",
+  "version": "1.0.0",
+  "description": "Sell your things on eBay through Caddie: see what is listed and sold, answer Caddie's questions, approve listings, handle offers and buyers, and get items shipped.",
+  "author": {
+    "name": "Blackfin Research LLC",
+    "email": "support@caddieapp.dev",
+    "url": "https://www.caddieapp.dev"
+  },
+  "homepage": "https://www.caddieapp.dev/about/",
+  "keywords": [
+    "selling",
+    "ebay",
+    "resale",
+    "listings",
+    "shipping"
+  ],
+  "icon": "./icon.png",
+  "documentationUrl": "https://www.caddieapp.dev/assistants/",
+  "supportUrl": "https://www.caddieapp.dev/support/",
+  "privacyPolicyUrl": "https://www.caddieapp.dev/legal/privacy",
+  "termsOfServiceUrl": "https://www.caddieapp.dev/legal/terms",
+  "license": "MIT"
+}
