@@ -1,8 +1,8 @@
 {
   "name": "blackfin-caddie",
   "displayName": "Caddie Seller",
-  "version": "1.0.0",
-  "description": "Sell your things on eBay through Caddie: see what is listed and sold, answer Caddie's questions, approve listings, handle offers and buyers, and get items shipped.",
+  "version": "1.0.1",
+  "description": "Sell on eBay with Caddie, an AI selling agent for resellers and everyday sellers.",
   "author": {
     "name": "Blackfin Research LLC",
     "email": "support@caddieapp.dev",
@@ -11,10 +11,15 @@
   "homepage": "https://www.caddieapp.dev/about/",
   "repository": "https://github.com/blackfin-research/caddie-for-claude",
   "keywords": [
-    "selling",
+    "reseller",
+    "reselling",
+    "selling agent",
+    "sell on ebay",
     "ebay",
     "resale",
+    "flipping",
     "listings",
+    "offers",
     "shipping"
   ],
   "icon": "./.claude-plugin/icon.png",

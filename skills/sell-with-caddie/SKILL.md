@@ -1,6 +1,6 @@
 ---
 name: sell-with-caddie
-description: Use when the person asks about selling their things with Caddie or on eBay through Caddie. Covers what is listed, sold or waiting on them, answering Caddie's questions, approving a listing, prices and offers, buyer messages, shipping a sold item, earnings, and problems with a sale. Needs the Caddie connector.
+description: Use when the person asks about selling or reselling their things with Caddie or on eBay through Caddie, whether they are a reseller or an everyday seller. Covers what is listed, sold or waiting on them, answering Caddie's questions, approving a listing, prices and offers, buyer messages, shipping a sold item, earnings, and problems with a sale. Needs the Caddie connector.
 ---
 
 # Sell with Caddie
