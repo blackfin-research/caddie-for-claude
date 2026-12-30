@@ -1,8 +1,8 @@
 {
   "name": "blackfin-caddie",
   "displayName": "Caddie Seller",
-  "version": "1.0.1",
-  "description": "Sell on eBay with Caddie, an AI selling agent for resellers and everyday sellers.",
+  "version": "1.0.2",
+  "description": "Sell on eBay with your AI selling agent, for resellers and everyday sellers.",
   "author": {
     "name": "Blackfin Research LLC",
     "email": "support@caddieapp.dev",

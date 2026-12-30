@@ -1,12 +1,14 @@
 # Caddie Seller
 
-Sell on eBay with Caddie, an AI selling agent for resellers and everyday sellers.
+Sell on eBay with your AI selling agent, for resellers and everyday sellers.
 
-Set your minimum price and choose how Caddie handles offers. Caddie keeps working after you close Claude, answering buyer questions and negotiating within your limits. Come back to see what sold, what needs your attention and what's ready to ship.
+Turn the things you no longer use into eBay sales with Caddie, your AI selling agent.
+
+Caddie keeps working after you close Claude. It answers buyers, handles offers within your limits and buys the shipping label. You ship the box.
 
 ## How it works
 
-You take photos in the Caddie app, and Caddie identifies the item, writes the listing, prices it from real sold prices, lists it on eBay, answers buyers, handles offers and buys the shipping label. You approve the plan and ship the box.
+Take photos in Caddie on iPhone, Android or the web. Caddie works out what it is, prices it from real sold prices and writes the listing. You approve the plan, and it goes up on your eBay.
 
 In Claude, ask what is waiting on you, what sold this week and what you have earned. Answer the questions Caddie asked about an item, approve a listing, change a price or your minimum, answer an offer, reply to a buyer, and mark a sold item packed or dropped off. Claude says what it is about to do and waits for your yes before anything that changes your listings or money.
 
